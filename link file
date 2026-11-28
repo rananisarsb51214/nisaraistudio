@@ -1,0 +1,7 @@
+GitHub https://github.com/rananisarsb51214/nisaraistudio
+| Need | Use |
+| --- | --- |
+| Exact calendar buckets | Tumbling |
+| Rolling / smoothed metrics | Hopping |
+| “Within last X minutes of any event” | Sliding |
+| Activity bursts / user sessions | Session |
